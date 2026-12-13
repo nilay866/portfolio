@@ -1,88 +1,81 @@
 NILAY PRADIP CHAVHAN
-Network Security Engineer | Cyber Security Analyst | Infrastructure Specialist
+Cyber Security Analyst | SOC Operations, Network & Cloud Security, and Python Security Automation
+Location: Navi Mumbai, Maharashtra, India
+Phone: +91 8669226005
 Email: nilaychavhan@gmail.com
 LinkedIn: https://www.linkedin.com/in/nilay-chavhan-272271188/
 GitHub: https://github.com/nilay866
 
 ================================================================================
-PROFESSIONAL SUMMARY
+EXPERIENCE SUMMARY
 ================================================================================
-Versatile, multi-disciplinary Network Security Engineer & Cyber Security Specialist with end-to-end production experience across perimeter defense (Fortinet FortiGate, Sophos XGS), centralized device orchestration (FortiManager, FortiAnalyzer), dynamic routing and VPN meshes (ADVPN, BGP, IPsec IKEv2, Dial-Up with EAP-TTLS), centralized SIEM/SOC engineering (Wazuh 4.x on GCP, MITRE ATT&CK), and Linux hypervisor administration (Ubuntu KVM, Netplan, Squid Proxy). Successfully architected, fully configured, and actively manage a multi-site network of 21 enterprise firewalls across multi-tenant enterprise clients (pharmaceutical manufacturing, national bullion & precious metals, infrastructure conglomerates, and global freight logistics). Adept at resolving 7-11 L2/L3 security and infrastructure incidents per shift, performing zero-downtime hardware migrations with 100% object parity validation, and building automated security tools using Python and PowerShell.
+Cyber Security Analyst with hands-on experience progressing from enterprise IT platform support at Cinépolis India and tier-1 corporate/banking support at Kanishka Software to multi-client SOC, endpoint, and network security engineering at Integrated Infosec India. Across these three roles, I have administered Windows/Linux servers and Active Directory, supported software baselines for banking and enterprise clients, and led production Wazuh SIEM/OpenSearch operations, VAPT reviews, multi-vendor firewall/SD-WAN deployments, hybrid cloud networking (AWS, GCP, Azure), and Python security automation.
 
 ================================================================================
-CORE TECHNICAL COMPETENCIES
+CORE TECHNICAL SKILLS
 ================================================================================
-- Perimeter & Firewall Engineering: Fortinet FortiGate (FortiOS 7.2 / 7.4 / 7.6, FortiGate-1000F Core Hub down to 30G/50G/100F spokes), Sophos Firewall / XGS, SonicWall, Palo Alto Networks (exposure); FortiManager (centralized multi-tenant policy & device provisioning across 21+ sites), FortiAnalyzer (centralized logging & threat correlation), Web/URL Filtering, Application Control, Deep SSL/TLS Inspection, IPS/IDS, NAT/VIP Port-Forwarding, hit-counter verification (diagnose firewall iprope), dependency checks (diagnose sys checkused).
-- Enterprise Routing, Switching & Infrastructure: Hub-and-Spoke ADVPN (BGP Route Reflector AS 65000, dynamic shortcut tunnels), OSPF, Static Routing, Policy-Based Routing (PBR); SD-WAN Architecture (multi-ISP link aggregation, performance SLA probes, non-disruptive zone migrations); 802.1Q VLANs, Inter-VLAN Routing, Spanning Tree Protocol (STP), LACP Link Aggregation, completed 2 greenfield enterprise network builds from scratch (Core & PoE switches, APs, segmented VLANs); Network Monitoring via LibreNMS (SNMP bandwidth & uptime monitoring).
-- VPN & Hybrid Cloud Interconnects: Route-based IPsec (IKEv1 / IKEv2 parameter negotiation, DH groups, DPD, NAT-T), Remote Access Dial-Up SSL-VPN / IPsec (Active Directory LDAP authentication, EAP-TTLS XML, FortiClient deployment), Hybrid Cloud connectivity integrating on-premises FortiGates with Google Cloud Platform (GCP) and Microsoft Azure.
-- SOC, Threat Detection & Endpoint Security: Wazuh SIEM 4.x (Manager, Indexer, Dashboard on Ubuntu/GCP), OpenSearch, Centralized Syslog (UDP 514), MITRE ATT&CK Framework Mapping (Brute Force T1110, User Execution T1204, Remote Services T1021), Custom Level 0 Child Rules (false-positive suppression), Adversary Simulation via Hydra to validate active response triggers, File Integrity Monitoring (FIM), Symantec Endpoint Protection Manager (SEPM) IP migration & deployment handbooks, Sophos Central EDR endpoint threat isolation.
-- Automation, DevOps & Web Tooling: Python 3 (automated parsers, data extraction, report generators, batch orchestrators), PowerShell (migration suite & parity auditing), Bash/Shell, Docker containerization, AWS (Terraform HCL, Lambda), GitHub Actions CI/CD; Web Application Engineering with Modern Vanilla JavaScript (ES6+), HTML5, CSS3, zero-dependency client-side architectures, and Web CLI terminal emulators.
+- Wazuh SIEM & SOC Operations: Wazuh Manager, Indexer & Dashboard; endpoint agent deployment; custom XML decoders & noise-suppression rules; File Integrity Monitoring (FIM); Security Configuration Assessment (SCA); vulnerability detection; Active Response; OpenSearch JVM/shard tuning; alert & phishing triage.
+- Compliance & Vulnerability Management: PCI DSS, HIPAA, NIST, and MITRE ATT&CK mapping; client VAPT report validation; exposed-port and firewall policy audits; compensating controls; CVE tracking.
+- Endpoint Security, Proxy & Certificates: Sophos Central EDR (alert triage & auto-isolation); Symantec Endpoint Protection Manager (SEPM 14.3); Trend Micro DLP proxy testing; Squid SSL-Bump; Caddy reverse proxy; internal Root CA & custom TLS certificate deployment.
+- Network & Perimeter Security: Fortinet FortiGate (FortiOS 6.2–7.6), FortiManager, FortiAnalyzer, Sophos XGS, SonicWall; Routing & Switching (BGP, OSPF, RIP, VLANs, LACP); SD-WAN, IPsec VPN, ADVPN, Policy-Based Routing (PBR), failover & load balancing; FSSO/LDAP; Netskope ZTNA.
+- Cloud Networking: AWS (VPCs, Subnets, Route Tables, Security Groups, Site-to-Site VPN, IAM); GCP (VPC Networks, Cloud VPN, Cloud Router/BGP, Firewall Rules); Azure (VNets, VPN Gateways, UDRs, NSGs).
+- Linux, Infrastructure & Monitoring: Ubuntu Linux, KVM/QEMU (virsh, Netplan), Docker & Docker Compose, Windows Server (AD DS, GPO, DNS, DHCP), Postfix & OpenDKIM (SPF/DKIM/DMARC), LibreNMS monitoring, load balancers.
+- Security Automation & Documentation: Python (FastAPI, asyncio, pytest, python-pptx, Pillow, openpyxl), PowerShell, Bash, Git; solution architecture & design, pre-deployment, baseline, post-deployment/As-Built documentation, SOPs & client POCs.
 
 ================================================================================
 PROFESSIONAL EXPERIENCE
 ================================================================================
 Integrated Infosec India Pvt. Ltd. | Navi Mumbai, India
-Cyber Security Analyst
-August 2026 - Present
-(Promoted from Cyber Security Intern, May 2026 - August 2026)
+Cyber Security Analyst (Aug 2026 – Present) | Technical Support Intern (May 2026 – Aug 2026)
 
-- Multi-Vendor Firewall & Security Engineering: Configure, manage, and troubleshoot multi-vendor firewalls (Fortinet FortiGate FortiOS 7.2/7.4/7.6, Sophos Firewall, SonicWall; limited Palo Alto exposure) across 10-15+ enterprise clients spanning pharmaceutical, logistics, and real estate sectors.
-- FortiManager & FortiAnalyzer Orchestration: Manage centralized policy and VPN configuration across 21 client sites via FortiManager; use FortiAnalyzer for centralized log visibility, traffic forensics, and SIEM monitoring.
-- Greenfield Network Builds & Infrastructure: Designed end-to-end LAN/WAN infrastructure, completing 2 greenfield enterprise network builds from scratch (core switches, PoE switches, APs, and segmented 802.1Q VLANs).
-- BGP Route Reflection & ADVPN Mesh: Designed and deployed nationwide ADVPN architecture integrated with BGP Route Reflection at HO. Configured Static Routing, OSPF, and SD-WAN rules for multi-ISP WAN link resilience.
-- SLA Ticket Resolution & Shift Triage: Resolve 7-11 network/security tickets per shift under SLA — policy creation, VPN-down troubleshooting, WAN link failover, tunnel migration, and NAT/DHCP.
-- Wazuh SIEM & MITRE ATT&CK Mapping: Monitor and tune Wazuh SIEM detection rules across FortiGate, Sophos, Windows, and Linux/SSH log sources; completed full MITRE ATT&CK mapping (brute-force T1110.001, malware execution T1204.002, remote services T1021.004).
-- Adversary Simulation & Testing: Validated SSH brute-force detection end-to-end using simulated attacks (Hydra) against production Wazuh alert rules, and validated Linux File Integrity Monitoring (FIM).
-- Identity-Aware Access & Cloud Connectivity: Support access provisioning by syncing Active Directory groups to FortiGate for scoped, policy-based access control; integrated GCP and Azure cloud environments with on-prem FortiGates for secure hybrid connectivity.
-- Network Availability & Telemetry: Monitor network performance, bandwidth, availability, and uptime via LibreNMS across managed client and ISP-side infrastructure.
+- Wazuh SIEM & OpenSearch: Deployed Wazuh agents across endpoints and servers; built custom XML decoders and noise-suppression rules, FIM, CVE/phishing triage, OpenSearch reliability tuning (4 GB → 8 GB heap, 3 → 1 shard/day across 631 shards), and client POCs.
+- VAPT & Security Audits: Reviewed client VAPT reports against live firewall and infrastructure configurations, validating exposed ports, compensating controls, and remediation steps.
+- Endpoint, Proxy & Certificates: Managed Sophos Central EDR (alert triage & auto-isolation), authored a SEPM 14.3 IP migration runbook (200+ endpoints), tested Trend Micro DLP proxy interoperability with Squid SSL-Bump and Caddy, and deployed internal Root CA/TLS certificates.
+- Infrastructure & Monitoring: Administered Ubuntu Linux, Docker, KVM/QEMU (FortiAnalyzer VM), Postfix + OpenDKIM SMTP relays behind non-SNAT VIPs, load balancers, and centralized monitoring via LibreNMS (54 WAN links) and Wazuh.
+- Enterprise & Cloud Networking: Engineered multi-site routing and switching, SD-WAN, IPsec VPN, BGP, RIP, ADVPN, WAN failover, load balancing, and Policy-Based Routing (PBR); integrated hybrid cloud networking across AWS (VPCs, Subnets, Route Tables, Security Groups, Site-to-Site VPN), GCP (VPC Networks, Cloud VPN, Cloud Router/BGP, Firewall Rules), and Azure (VNets, VPN Gateways, UDRs, NSGs).
 
 Kanishka Software Private Limited | Mumbai, India
-IT Support Executive
-February 2026 - May 2026
+Support Executive (Feb 2026 – May 2026)
 
-- Delivered technical support and enterprise application deployment for premier banking, financial, and multinational corporate client environments under strict SLAs.
-- Administered Active Directory (AD DS) user accounts, role delegation, access permissions, security groups, and password resets; supported Microsoft 365 (O365) services.
-- Diagnosed and resolved hardware, software, network connectivity, and operating system issues across Windows, macOS, and Linux client environments.
-- Triaged, tracked, and resolved enterprise technical support tickets under defined SLA turnaround times, maintaining standardized incident resolution documentation.
+- Enterprise & Banking Client Delivery: Delivered technical support, software deployment, patching, and workstation security baseline checks for enterprise and banking clients including JPMorgan Chase, General Mills, and State Bank of India (SBI).
+- Incident Triage & Log Analysis: Triaged and resolved application, operating system, and connectivity incidents under SLA by analyzing Event Viewer/system logs and escalating defects to engineering teams.
+- Standardized Documentation: Maintained structured incident-resolution reports and repeatable support workflows.
 
-Cinépolis India Pvt. Ltd. | Mumbai, India
-IT & Platform Support Associate
-February 2025 - August 2025
+Cinépolis India | Mumbai, India
+IT & Platform Support Associate (Apr 2025 – Aug 2025)
 
-- Administered on-premise Windows Server Active Directory (AD DS, GPO, DNS, DHCP) and Linux server environments, managing user access privileges and ACLs for 100+ workstations and POS transaction systems.
-- Diagnosed and resolved Layer 2/3 network incidents including IP address conflicts, default gateway misconfigurations, switch trunk port tagging errors, and CCTV network disruptions.
-- Enforced edge firewall security policies and web-filtering rules to prioritize business-critical ticketing traffic and eliminate unauthorized bandwidth consumption.
-- Coordinated with telecom ISPs and hardware vendors for leased-line restorations under strict 4-hour SLA penalty windows and conducted scheduled backup restoration drills to guarantee disaster recovery readiness.
-
-Sound Solutions | Mumbai, India
-Technical Infrastructure Trainee
-May 2019 - June 2019
-
-- Executed structured Cat6 cabling, switch patch panel crimping, and 802.3 Ethernet termination for enterprise LAN buildouts.
-- Conducted Fluke cable certification testing, patch cord verification, and hardware diagnostic verifications.
+- Systems & Access Control: Administered Windows Server (Active Directory, DNS, DHCP) and Linux infrastructure, maintaining user access controls and endpoint security across workstations and POS environments.
+- Network & Perimeter Support: Configured routers, switches, and edge firewalls; resolved IP/subnet conflicts, VLAN issues, and web/content filtering policies under SLA.
 
 ================================================================================
-KEY TECHNICAL PROJECTS
+KEY PROJECTS
 ================================================================================
-- Automated FortiClient VPN Profile Generator (ScriptAutomation): Wrote a Python automation tool (vpn_script.py, available on GitHub: nilay866/ScriptAutomation) that captures gateway parameters, compiles XML connection profiles supporting IKEv1/IKEv2 and EAP-TTLS (Method 2) for AD LDAP, and programmatically imports them into FortiClient via fcconfig.
-- Autonomous SOC Telemetry & IP-Ban Engine: Built custom Python daemons (ip-ban-manager.py) on Linux to tail live Wazuh alerts.json event streams, parse high-severity brute-force and port-scan detections, and programmatically generate perimeter firewall blocklist objects to isolate threats in real time.
-- FortiGate Web CLI & Diagnostic Reference Portal: Engineered an operational web portal and quick-reference diagnostic console (GitHub: nilay866.github.io) indexing mission-critical FortiOS CLI commands for BGP routing, IPsec tunnel debugging, packet sniffing, and flow traces.
-- Cloud Infrastructure & Cost Tracking (IaC): Developed modular Terraform (HCL) and AWS Lambda scripts (GitHub: nilay866/aws-cloud-cost-calculator) to provision cloud resources and automatically track recurring compute and storage expenditure.
+- Wazuh SOC Copilot — Lightweight AI Security Operations Chatbot
+  Technologies: Python 3.12, FastAPI, Asyncio, Wazuh Manager & OpenSearch APIs, SQLite WAL, Multi-Provider LLMs, systemd, pytest
+  Engineered a low-memory (~36.6–50 MB RAM) AI SOC assistant querying live Wazuh (:55000) and OpenSearch (:9200) APIs on demand with 12 agentic investigation tools (parallel host/alert/CVE/SCA correlation, streaming .json.gz archive search), HMAC-SHA256 + scrypt RBAC, and a Human-in-the-Loop Active Response approval gate.
+
+- Pan-India Enterprise Greenfield Network & ADVPN Infrastructure Deployment
+  Technologies: FortiGate (FortiOS 7.x), FortiManager, ADVPN, iBGP Route Reflection, IPsec Phase 1/2, SD-WAN, Aruba Instant On 1930, VLANs
+  Established new greenfield branch network infrastructure from scratch (core/PoE switches, access points, and VLAN segmentation) and deployed hub-and-spoke ADVPN with BGP route reflection across distributed sites in India, resolving Hub next-hop-self and Phase 1/Phase 2 rekey lifetime mismatches.
+
+- Multi-Tenant Centralized SOC/NOC Alerting & Automated CDC MIS Pipeline
+  Technologies: Wazuh 4.x, OpenSearch 2.x, Docker Compose, Postfix, OpenDKIM, LibreNMS, FortiGate VIP, Python (python-pptx, Pillow), Frappe Helpdesk
+  Consolidated 4 distributed client Wazuh SIEMs and an internal LibreNMS cluster (54 WAN links) into a Dockerized Postfix + OpenDKIM (RSA-256) relay behind non-SNAT FortiGate VIPs feeding automated Frappe Helpdesk tickets, paired with Python automation generating monthly CDC executive MIS decks.
 
 ================================================================================
-EDUCATION & ACADEMIC CREDENTIALS
+EDUCATION
 ================================================================================
-- Master of Technology (M.Tech) in Computer Engineering (2026)
-  Chhatrapati Shivaji Maharaj University (CSMU)
-- Bachelor of Engineering (B.E.) in Computer Engineering (2024, CGPA: 7.75)
-  CSMIT Panvel, University of Mumbai
-- Diploma in Computer Engineering (2021, 70.29%)
-  Saraswati Institute of Technology (SIOT), Kharghar
+- Bachelor of Engineering (B.E.) in Computer Engineering — CSMIT Panvel, University of Mumbai (Nov 2022 – Jun 2025 | CGPA: 7.75)
+- Diploma in Computer Engineering — Saraswati Institute of Technology (SIOT), Kharghar (Aug 2019 – Jul 2022)
 
 ================================================================================
-CERTIFICATIONS & ACCREDITATIONS
+CERTIFICATIONS & TECHNICAL TRAINING
 ================================================================================
-- Fortinet Certified Associate (FCA) in Cybersecurity - Fortinet Training Institute
-- Fortinet Certified Fundamentals (FCF) in Cybersecurity - Fortinet Training Institute
-- FortiGate 7.6 Operator - Practical Core Administration & Firewall Policies
-- Cisco Certified Network Associate (CCNA 200-301) - Curriculum Trained & Enterprise Hands-On Labs
+- Fortinet Certified Associate (FCA) in Cybersecurity — Fortinet (May 2026 – May 2028)
+- Fortinet Certified Fundamentals (FCF) in Cybersecurity — Fortinet (May 2026 – May 2028)
+- Fortinet FortiGate 7.6 Operator — Fortinet (May 2026)
+- Introduction to the Threat Landscape 3.0 & Getting Started in Cybersecurity 3.0 — Fortinet (May 2026)
+- AWS SimuLearn: Cloud Practitioner (EC2, S3, RDS, IAM, VPC) — Amazon Web Services
+- Cybersecurity 101 Completion Certificate (Oct 2026)
+- Claude Academy: Claude Code 101, Claude 101 & AI Fluency — Anthropic (Nov 2026)
+- Unstop Tech Fair 2025 — Data Analyst Internship Participation Certificate (Jan 2026)
